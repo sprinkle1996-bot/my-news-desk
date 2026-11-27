@@ -107,7 +107,7 @@
     async function init() {
       renderFilters();
       try {
-        const res = await fetch(`./data/news.json?t=${Date.now()}`);
+        const res = await fetch(`https://raw.githubusercontent.com/sprinkle1996-bot/my-news-desk/main/data/news.json?t=${Date.now()}`);
         const data = await res.json();
         allArticles = data.articles || [];
         document.getElementById("updated").textContent =
