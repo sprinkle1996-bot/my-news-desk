@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom News Desk</title>
+  <style>
+    :root { --bg: #0f1115; --card: #181c23; --text: #e6e8ec; --muted: #8b949e; --accent: #3b82f6; --border: #2a303c; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem; }
+    header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
+    h1 { font-size: 1.5rem; }
+    #updated { font-size: 0.85rem; color: var(--muted); }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+    .filter-btn { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 0.4rem 0.85rem; border-radius: 999px; cursor: pointer; font-size: 0.85rem; }
+    .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .feed { display: flex; flex-direction: column; gap: 0.75rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+    .meta { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .badge { color: var(--accent); font-weight: 700; }
+    .title { font-size: 1.05rem; line-height: 1.4; color: var(--text); text-decoration: none; font-weight: 500; }
+    .title:hover { text-decoration: underline; }
+    .actions { display: flex; gap: 0.75rem; margin-top: 0.25rem; }
+    .archive-link { font-size: 0.8rem; color: #93c5fd; text-decoration: none; }
+    .archive-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>News Desk</h1>
+    <span id="updated">Loading...</span>
+  </header>
+
+  <div class="filters" id="filters"></div>
+  <main class="feed" id="feed"></main>
+
+  <script>
+    const SOURCES = ["All", "Reuters", "AP", "WSJ", "BBC", "The Athletic"];
+    let allArticles = [];
+    let activeSource = "All";
+
+    function renderFilters() {
+      const container = document.getElementById("filters");
+      container.innerHTML = "";
+      SOURCES.forEach(src => {
+        const btn = document.createElement("button");
+        btn.className = `filter-btn ${src === activeSource ? "active" : ""}`;
+        btn.textContent = src;
+        btn.onclick = () => { activeSource = src; renderFilters(); renderFeed(); };
+        container.appendChild(btn);
+      });
+    }
+
+    function renderFeed() {
+      const feed = document.getElementById("feed");
+      feed.innerHTML = "";
+      const list = activeSource === "All"
+        ? allArticles
+        : allArticles.filter(a => a.source === activeSource);
+
+      if (!list.length) {
+        feed.textContent = "No stories found.";
+        return;
+      }
+
+      list.forEach(item => {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const meta = document.createElement("div");
+        meta.className = "meta";
+        const badge = document.createElement("span");
+        badge.className = "badge";
+        badge.textContent = item.source;
+        const time = document.createElement("span");
+        time.textContent = item.timestamp
+          ? new Date(item.timestamp * 1000).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })
+          : "";
+        meta.append(badge, time);
+
+        const title = document.createElement("a");
+        title.className = "title";
+        title.href = item.link;
+        title.target = "_blank";
+        title.rel = "noopener noreferrer";
+        title.textContent = item.title;
+
+        card.append(meta, title);
+
+        if (item.archive_url) {
+          const actions = document.createElement("div");
+          actions.className = "actions";
+          const arch = document.createElement("a");
+          arch.className = "archive-link";
+          arch.href = item.archive_url;
+          arch.target = "_blank";
+          arch.rel = "noopener noreferrer";
+          arch.textContent = item.archive_available ? "View Archive.org Snapshot ↗" : "Check Archive.org ↗";
+          actions.appendChild(arch);
+          card.appendChild(actions);
+        }
+
+        feed.appendChild(card);
+      });
+    }
+
+    async function init() {
+      renderFilters();
+      try {
+        const res = await fetch(`./data/news.json?t=${Date.now()}`);
+        const data = await res.json();
+        allArticles = data.articles || [];
+        document.getElementById("updated").textContent =
+          `Updated ${new Date(data.updated_at).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}`;
+        renderFeed();
+      } catch (err) {
+        document.getElementById("updated").textContent = "Waiting for first GitHub Action run...";
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
