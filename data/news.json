@@ -1,6 +1,294 @@
 {
-  "updated_at": "2026-12-30T16:56:33.153898+00:00",
+  "updated_at": "2026-12-30T22:44:16.181813+00:00",
   "articles": [
+    {
+      "source": "BBC",
+      "title": "Mums who pushed for online safety changes get New Year Honours",
+      "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+      "timestamp": 1798669959,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC",
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 22:30:05 GMT",
+      "timestamp": 1798669805,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "WSJ",
+      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+      "link": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+      "published": "Wed, 30 Dec 2026 21:52:00 GMT",
+      "timestamp": 1798667520,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews"
+    },
+    {
+      "source": "Reuters",
+      "title": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5",
+      "published": "Wed, 30 Dec 2026 21:36:49 GMT",
+      "timestamp": 1798666609,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "AP",
+      "title": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail - AP News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZNb1VQazNCRFhSUUlNUXo2MDJ4WDZtWEY4b0k3c2RaQ1ZiRFd6aGQzMFZjdkV2bmF0UmdDOFk3alZad0VyODFLT3BOTjVCM1htckd1ekNFbjJYM0x1Q0dmUUVJZWJBV01ub2hCZkU1a2todnFhLUloVzQ5cjYyMU94R0xxbFB6TkFpaUdBMjIxMFk2andsUWRjVUJYMW15ZHRXOQ?oc=5",
+      "published": "Wed, 30 Dec 2026 21:31:00 GMT",
+      "timestamp": 1798666260,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "AP",
+      "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day - AP News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVmNhSHJmenl3YWFYYTJvcjRLRi1YbjBoU29Vc1dod1FWWFZQeXZjTnZqc09hOHJxTmVyRXJIOEkzbE56T3loU3p0RTd0aGZ2YXkwLVRIQldCSWlTSGVSY3NJaVVTWWZSaGk0TnFLVkxNYVYtRkk1a1E4SFRVVzduaTZHMkc5M001YWJpaUxYQUpmYWs?oc=5",
+      "published": "Wed, 30 Dec 2026 21:19:00 GMT",
+      "timestamp": 1798665540,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "BBC",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+      "timestamp": 1798664607,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261230211549/https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "The Athletic",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORTZLMVJJanROWGZ0bkNHVmIyOXVlWUc5M3dZV1J0SlZFb0UwbGZRZm9paGlLd0FlQVduOWc2aDJSaGphbldpTEZLWVl1X0VzTW9SUEFmdURJd3J5NVhQT3dwX05oNFNxU0V5TDBkcXU3MC02bGZ0ekIzX05tS2lyVkVuR2N0Sm5JSUpIRGlWQ3N6LW5qUUU0SkJPOXIwX0dyQy0zNEF3WlRxdXQzc1Z0UkJNZC01RnlXYUdKTTNuUDV4bUdGWFo3V1hVanQ0QVNqN3FOVGNJTTQ5ZXlpVHBXLUZnNkJLVG8yUU42MGNmZFlSTEUtRmtXanc2ZE5BUko2WDBPVFQzUQ?oc=5",
+      "published": "Wed, 30 Dec 2026 20:59:22 GMT",
+      "timestamp": 1798664362,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "The Athletic",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZGRaR3Yzbkp4ZHlpcWVTUXM4cnJGMG9aLXhoZ21pckpSOV9yNXVyZVVqWWpDWEpzRW84YmZsWUJUMzR3bWNXQVFEdGR6eG9ycmdqRVA5RzRrNGZqX0xYbVBNVE1TUm5MVFJhcHdWVmpDazluQ2g1TjZ5d09NaU1MWTlvU1IwNDRTVlpUdkVTTTZsbFo0QktXME45TlRoUmVHbWxSNUtoRGljcGVpbmdaODE0Vm9uWjBJQjk2a1ItSG5RMDVaT1d5NldzUDJlX0FFV09PdVpPU3o0Z2J1czhSLVJXajdTTHB0cm1adDc2ZUVyU1pMOWhQa2toOHd6c0lCZzRv?oc=5",
+      "published": "Wed, 30 Dec 2026 20:29:59 GMT",
+      "timestamp": 1798662599,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "The Athletic",
+      "title": "NHL trade matchmaker - The New York Times - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVXNhUWlha05GV3hHdVZLUmp6Y0phSUxHQkFFZ3hUdDFxWE82VnFFUldpai1mWFhwcnhDT1B1Z0FGMUIyakwtcTFBei1FWi1VdVNBOWFvWU5KU1Bsc2pNNFYzRVUyQkdlcGdSX3MzTlFwd1FsZEpnRFRvSTI3QXNGSWJtWm1zQ1hhU3pBS0JDbkJMRVVDTHlqblBnQk14SXZtQl8xSFR0VEhQUDBuQXpYYjRDVHUzTkhPa1VJT1RaMTVOMUo5djJhNVdBYlVqNEpIalEzUkFUeDlEUjdNaTFoUGFwc3BLc0t5bmVHd0ItZzZONEptZ3ZGclM4Z2o2ZW9pNmpqakpINFkwZThCd0RCVGZHQ3YwWTFpN2dtQnpB?oc=5",
+      "published": "Wed, 30 Dec 2026 20:25:53 GMT",
+      "timestamp": 1798662353,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "BBC",
+      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 20:19:05 GMT",
+      "timestamp": 1798661945,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "The Athletic",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVF9FOG1VQ0h3YUVrOWlhc3lCbnIwYUE2NGFFNmVHYkgzNWZ4UmszdFYwdVNWcm54ZXFhQVNrbTJnYnBQWF9iYTFPR1MxT3JCcW9wMXkwVUk2VTFuZXVZTnNOQlNwRUg3dVNncXFnS1dvcjh1NXluQWdnWXl5NVdrcmwwYU9vLW5kdWdja0VtQk12cVpFeWh1OVpKaTVNUDJncEFlX2FYc3FoOEwwaUZaQ0t6QmFEODNDUmFLZGwwSVhzcHlRaU1wMEw3WDI5OUVyZFUxcEEwZ1pURnYzYjIycS1oaDBWWlRKY0FwNUFLN0RKWVpJbXdxQ216R3RfUHJuODF3NXVZM282YUpUVkhLOTVsTmZQc2kxOTNkZkRORG55Zw?oc=5",
+      "published": "Wed, 30 Dec 2026 20:07:25 GMT",
+      "timestamp": 1798661245,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "AP",
+      "title": "Cuba detains and harasses dissenters after US strike, rights groups say, fueling fear of a crackdown - AP News",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPckk0MFZMODNDNlZwREZFMm5TSVhVVE5RNnR6UG9fRTE4VTJXN3ZUTDc2VlRRU3pGUHVrLWRFMWw3Qlp4Q0QzcXZQQTNPRHRkRkRkZkNZMWtnaEVBeEZOa1k0QXBIUS1EbUMySmYxYm9JT2ZiZW5QWTQyakFVTXQyNDdrZ0N5eDlOX2dtSzIyak5XQXlOa0k0RFhiZlEwUmNlUmExeUwxa3N5d1RLcjFxcmNFNURPS1VVYzQ5dQ?oc=5",
+      "published": "Wed, 30 Dec 2026 20:05:00 GMT",
+      "timestamp": 1798661100,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "published": "Wed, 30 Dec 2026 19:59:09 GMT",
+      "timestamp": 1798660749,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "The Athletic",
+      "title": "Giants have discussed Aaron Rodgers as New York explores QB options: Source - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3ExWmJ6dkkzZXRsNzdKV1R2X19rSE9rYmZUbnEzRVgtOEhtU3FhNWlJSHRWbVRZZF9qeTZrNGVfYmMxMmh4aTBxZzJ4SW5vbE1JSllDTkp5Mk9iTTBwYXBVVGVEVHI0LVhLRXpKVkhMZm1wSm9oNlBtV25tdEZDb2lRUDZqZXItRm5MN3JBWXVUc05HaFAyN243LXVYYXJzQ2Q0?oc=5",
+      "published": "Wed, 30 Dec 2026 19:58:36 GMT",
+      "timestamp": 1798660716,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+      "published": "Wed, 30 Dec 2026 19:48:36 GMT",
+      "timestamp": 1798660116,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "The Athletic",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ2Z2V1pyelRfMFJheVJ5Nmxpb0tnZXpVNXBLUWVzWGhfd3NfWFBoMkhNQUttYUJLU2Z2WkRjWDJoSlhXNjRFZnJnTEJRdVp1V180azV1NlNFVnY4d2ZlanJIbVdyNEdGdGhTVzlmYlRUQ28xRVZfMzVCWExqbHFHQ1haeFg4Yjc1amJMVl9aa3hsSy0tbXJLYjZuLUJuZnN1bTE0cmhVLU9EYUVLR1VyRTRkUmkzNGtHZjBNc19mWXpJWkZ0eHZldVZTS3otX2VUeVRlY3VhTmZhdkJ3Y01hYVU3d1VrR2QyY1JEWFYxNTh1Y2Q5ZDZwVnVGMHNYU28?oc=5",
+      "published": "Wed, 30 Dec 2026 19:45:48 GMT",
+      "timestamp": 1798659948,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "AP",
+      "title": "Massachusetts voters said they want more government transparency. Lawmakers say not for them. - AP News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXlvdWxLSUZHQ284enUwZmxKWlpWZnZpTjJ6WS1ZZktzcGRHM05kN3doNzFqUzNjUkIwRklTdGdaeks3TFFhdVFnUWU4b19MWlVMZFB6ZEVuZXhEaTRHZkhGMm9EV0pJeERuRHlMUXlQdlZSUmFWaGNxa1o0NkhseGIyQXZXVlVscWhfaGVYU2VlN01iYlNTdloxRW1SR1Z5WHJzbzZR?oc=5",
+      "published": "Wed, 30 Dec 2026 19:23:00 GMT",
+      "timestamp": 1798658580,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "BBC",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 19:17:46 GMT",
+      "timestamp": 1798658266,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261230195920/https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "AP",
+      "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+      "published": "Wed, 30 Dec 2026 19:17:00 GMT",
+      "timestamp": 1798658220,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?oc=5",
+      "published": "Wed, 30 Dec 2026 18:58:54 GMT",
+      "timestamp": 1798657134,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "title": "Banks tighten cyber defences amid wave of year-end attacks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamdPcTZrZUxwLVFrMmxFd2tHT21HaVBNTTd6WG9vWkJnN1VFU1ZWYmVIVUlIalhwUjFfTUpPMnFTVVN6cUdGYm9scFFPY3gtOUI2ZFFCQnNCMGZKWlkzYTh1Z0o0d3BTdkdhcUV3STVCV3dncDY0cnVXNHMtbXFfUXNYX25QZUtQWFNGdm9JUXB2V1FrejV6NTFfWDlLY3Q0NlcxX3BRbFFXdDdZLXRNRFpXOWVTdw?oc=5",
+      "published": "Wed, 30 Dec 2026 18:57:59 GMT",
+      "timestamp": 1798657079,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "title": "Chess-Norway's Carlsen claims 10th world blitz title with dominant win over Gurel - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOFRuZ0JJbnhXaExGTUZzd3dnd2lHMWJ4eWUycVh3WkNUZXNaa3BBVGo2WW56cmcwTldtMTdNVFV6cWF0RHNtbnhvQ0h5OXl1cDZpWHM5b05nSGRUQXpqUzdVV2l3b1ZQcHpfcDFzVUNrd0NqeFJFc2NYX2x4SE9nM1hVRzFOSVY5bGxSbloyX2p4NDBsdk1IODRrQ0ZqVWVTeVBJVmJRSnZDRnFqNEY3SWt1WFZ0bk5PbnJld0JqR0Zmcnd2ZGNF?oc=5",
+      "published": "Wed, 30 Dec 2026 18:54:51 GMT",
+      "timestamp": 1798656891,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "AP",
+      "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins - AP News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+      "published": "Wed, 30 Dec 2026 18:54:00 GMT",
+      "timestamp": 1798656840,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "title": "Cargo, charter flights return to Havana after US military strikes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
+      "published": "Wed, 30 Dec 2026 18:53:50 GMT",
+      "timestamp": 1798656830,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "WSJ",
+      "title": "High in the Himalayas, Engineers Tackle a Plumbing Puzzle to Avert Deadly Floods",
+      "link": "https://www.wsj.com/world/asia/high-in-the-himalayas-engineers-tackle-a-plumbing-puzzle-to-avert-deadly-floods-70739308?mod=rss_worldnews",
+      "published": "Wed, 30 Dec 2026 18:49:00 GMT",
+      "timestamp": 1798656540,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/asia/high-in-the-himalayas-engineers-tackle-a-plumbing-puzzle-to-avert-deadly-floods-70739308?mod=rss_worldnews"
+    },
+    {
+      "source": "The Athletic",
+      "title": "The Athletic - The New York Times - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZllDMTZvMVc1WW14TEw4UXhwY3M0S01BMW5VeEFqcGszTHJNSUV0Z00yeW5TenVGYXJjNGVuWjRTNDZabUc3TWdYMUxzZDBadjNVWGZMazdXWnM4cW82X2hwNmRQSXBaZXV1Rm15V1FTN3otbk40WXVvZjAyX0dLY3UzdXlQRHpsT3lrcnBJUXdvdTRKYTcwZ0k0TVZKWGFTOUNRNkc5Y1liRC1pbl9udTY3TjZUaTJacEMwdkNYMFEzZzZjSkhSOGxFV05CTzNPb1ZkV0drSDg0eHI4WS1DSUxVUUw5bVFla1MzU2ZNakdySUtFdFQzSTE3UWxRcmd3S1oyTA?oc=5",
+      "published": "Wed, 30 Dec 2026 18:44:47 GMT",
+      "timestamp": 1798656287,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
+      "published": "Wed, 30 Dec 2026 18:35:23 GMT",
+      "timestamp": 1798655723,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "BBC",
+      "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 18:33:47 GMT",
+      "timestamp": 1798655627,
+      "archive_available": true,
+      "archive_url": "http://web.archive.org/web/20261230185959/https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "WSJ",
+      "title": "Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay",
+      "link": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a?mod=rss_worldnews",
+      "published": "Wed, 30 Dec 2026 18:14:00 GMT",
+      "timestamp": 1798654440,
+      "archive_available": false,
+      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a?mod=rss_worldnews"
+    },
+    {
+      "source": "The Athletic",
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNVVBaRVFJZGRCelF0ZS14X1FOaHRsMXRzMnlCOEIyR0ZRdW9IRlViZE5WVVpaak00RmtJUkRWaGdZSmlsYlI5QWJzQkdHQUE4TWU4WTNYdjhtRF93NHBIdFZIcWdfdzRIX0t5UGx5VGZPbUJXbVljMUxvclNLc1Z5d3IxODcybW5RWVFMdjNyUUVpYzNEbV82eDdwaGM2aHdReUFGQXlHa3hTeVo3OEhBMDJyUzdaY3cxQ2N4SWJFMkQycXRIYnN0WG15bTREaGRpLTdGR0NxVEtpOU56bE5RR1EzUkx6NWRHNkxtbncxNUFUdnlILTlONlprXzM1aV90V2dBQ2ltSExTazF4NjBJNlJVSi1rbEdJXzhkZUJReTJadw?oc=5",
+      "published": "Wed, 30 Dec 2026 18:07:39 GMT",
+      "timestamp": 1798654059,
+      "archive_available": false,
+      "archive_url": null
+    },
+    {
+      "source": "Reuters",
+      "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
+      "published": "Wed, 30 Dec 2026 17:11:43 GMT",
+      "timestamp": 1798650703,
+      "archive_available": false,
+      "archive_url": null
+    },
     {
       "source": "BBC",
       "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
@@ -21,15 +309,6 @@
     },
     {
       "source": "BBC",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 16:25:19 GMT",
-      "timestamp": 1798647919,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261230134015/https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 16:12:12 GMT",
@@ -39,21 +318,12 @@
     },
     {
       "source": "AP",
-      "title": "Vessel ablaze after being struck off the United Arab Emirates’ coast, and other Mideast news - AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw?oc=5",
-      "published": "Wed, 30 Dec 2026 16:12:00 GMT",
-      "timestamp": 1798647120,
+      "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’ - AP News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
+      "published": "Wed, 30 Dec 2026 16:01:00 GMT",
+      "timestamp": 1798646460,
       "archive_available": false,
       "archive_url": null
-    },
-    {
-      "source": "BBC",
-      "title": "Man charged with murder of his mother in south-east London",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 15:34:27 GMT",
-      "timestamp": 1798644867,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC",
@@ -75,64 +345,10 @@
     },
     {
       "source": "Reuters",
-      "title": "Banks tighten cyber defences amid wave of year-end attacks - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamdPcTZrZUxwLVFrMmxFd2tHT21HaVBNTTd6WG9vWkJnN1VFU1ZWYmVIVUlIalhwUjFfTUpPMnFTVVN6cUdGYm9scFFPY3gtOUI2ZFFCQnNCMGZKWlkzYTh1Z0o0d3BTdkdhcUV3STVCV3dncDY0cnVXNHMtbXFfUXNYX25QZUtQWFNGdm9JUXB2V1FrejV6NTFfWDlLY3Q0NlcxX3BRbFFXdDdZLXRNRFpXOWVTdw?oc=5",
-      "published": "Wed, 30 Dec 2026 15:04:13 GMT",
-      "timestamp": 1798643053,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
-      "title": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG92aWVoWXFDZmtMdncxcUxmaWI5NjZaRDVCeUVQS0dtYWozcDRCb2ZsRmhySWdsUzNENWo1ZHA2Z2ZtX3FhX1hLTGFLbTk1Vk5lY1NKSEc0cWFBQl9feU04RlE3Uk9fZ2ZRQ3ZRZ284OXRPWEZra1V2QkF5Qksyc1FobkJyeEhmbnh5bGgyWHhfc1FnZEVySXdtMk9idkFfRE80THV2c0lqMHRCXzFhSHBXLTNIcFM2N2hTc0ktQnp1NGc2OUpEemxYT0o?oc=5",
-      "published": "Wed, 30 Dec 2026 15:02:46 GMT",
-      "timestamp": 1798642966,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
-      "title": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5",
-      "published": "Wed, 30 Dec 2026 14:56:42 GMT",
-      "timestamp": 1798642602,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "AP",
-      "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins - AP News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-      "published": "Wed, 30 Dec 2026 14:54:00 GMT",
-      "timestamp": 1798642440,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
       "title": "Greek government bans ministers from testifying in court over wiretapping scandal - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmczVk92aC1ySUtSMnlYMm9nN1cxZlRPRHQ5VHI3YWhzakV2VnZXNmdZS1BBSXRhWVU1cXBwbzBOZFdhVHN2S0JieDVrOWZ5eVJvaDFKMFhYRG82ZzFiY2VXb1M1dkxFSktfNksydERBdXgwWVkzX0VfWUFxWHdReDExdlhsSGxQdEN4LTBzQTYzT3RqckNOcW9MdlZieEpOM0x3ZHRzSTNRZ0YyU2dHamVDc2xkSTNVbEZ3SW1xZTlxc0RL?oc=5",
       "published": "Wed, 30 Dec 2026 14:46:09 GMT",
       "timestamp": 1798641969,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
-      "title": "Banksy, anonymous no more, carries on with his cheeky street art - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlFFMS0yNkFSdTZBMWk2VFh6d2NvbDd4Wk5zXzdxRzh3SVFUTkJkdm96TGJFUzZsN1d1YjN4eUxBbnplQXFoZlNRa0FkaWtnVjNNNS1RRHJIbTZzXzFyN2NKNE40VlROT1gyWHBXbXdiLWdTRm1xTjkzRDdWYkpHNUlPMzVjLU4yb0pRTnVsQUlEZzlXVjRyNlNvZUk3SHFEbEdORlI1QQ?oc=5",
-      "published": "Wed, 30 Dec 2026 14:31:00 GMT",
-      "timestamp": 1798641060,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
-      "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4?oc=5",
-      "published": "Wed, 30 Dec 2026 14:13:48 GMT",
-      "timestamp": 1798640028,
       "archive_available": false,
       "archive_url": null
     },
@@ -156,93 +372,12 @@
     },
     {
       "source": "BBC",
-      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:29:04 GMT",
-      "timestamp": 1798637344,
+      "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 13:11:10 GMT",
+      "timestamp": 1798636270,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "The Athletic",
-      "title": "NFL player poll: Why Dan Campbell, Kyle Shanahan, Sean McVay are preferred coaches - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTEhCMThILXFCdVktLUkzTFltSkI5a1RwSkZaQmRVdHp1b3F2M0JOdDQ5TDNtOVFCRUEzQkwtQnZjeHhtV3NJWHV5Q0dHS3ZNR253U3NvaTUxbVFkT0hOOVF0bUVoMEdpN09ONERDSlJFZVZranJCdlVqNmhvSnF0MFJxN3JJWlpRY25qNTFQcVJ5NjNiNXRZQ21POA?oc=5",
-      "published": "Wed, 30 Dec 2026 13:17:37 GMT",
-      "timestamp": 1798636657,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "BBC",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:03:45 GMT",
-      "timestamp": 1798635825,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261230095847/https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-      "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:02:34 GMT",
-      "timestamp": 1798635754,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261230133050/https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Reuters",
-      "title": "Santos goalkeeper Diogenes found dead after speedboat accident - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGhnUHRKOVg5d1VhOWtnbkFkY2IzWGczR1BSaE5zNzlYdWZydXpJd3l0OE1ncWpEbmFHcnltb0lFZ09yaExEMmRBTUw5TGY1T2JsemhwWGI0dEJlcUhJUFJleWhGVXhVX1VGVFczcWR3elg1ajBCNVdvdnZ4RVBObGVHU19HMVlXVWNOTXVlUFg5d1h6aDlzRlV6QlhQQlN3NnVVLXBXLXhGTjE4WHZOWHJ3?oc=5",
-      "published": "Wed, 30 Dec 2026 12:59:02 GMT",
-      "timestamp": 1798635542,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "AP",
-      "title": "Gucci faces backlash after executives say customers were ‘ripped off’ and milked ‘like cows’ - AP News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
-      "published": "Wed, 30 Dec 2026 12:58:00 GMT",
-      "timestamp": 1798635480,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
-      "title": "Israel to advance settlement expansion plans in the occupied West Bank - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObE1uV0pQX3JkWERfUC1FQ3l6RXQwTk9WOGZXM2U3OXNtdEdjMkdoLVZ2cXo0Y1ZCMWxQcUw2LXdPb1BUYVh1XzlYREJWa0xsOWtYckxhV0dWWVBYOVNGam9SNXVnV2w3OEk3U0U1ekJZeDFCOEo2Q1h1YW5jV2ZYbVdyUERNMTRSemNpM2VQY29GNjZZdjFSRWRaOXlkaWUxM0RpMDhiM2lqQVN3OEJKbA?oc=5",
-      "published": "Wed, 30 Dec 2026 12:42:09 GMT",
-      "timestamp": 1798634529,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
-      "title": "Pope accepts resignation of Spanish cardinal accused of sexual misconduct - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczh2NGhRaURuMThrQzkwWThaTU50Qjc4eGwxR1BZeEotSDFSTUVBLXBIMWZxUlF6ajJzdmRHV2JjY3F6NGVxOFBpZzdZRmJmZ1ZOVS1JRXpvVm9GUmhEc2ZaU3prQkxYVXM1UXlLd1hhSHpiUGthX0FxMjRFb1FKVjQ4OGo2bzkyOFRIdEFpUjJZRXk4cVNaWVh0Yng0UWxubFFfYXdiZHgzclYtWUE?oc=5",
-      "published": "Wed, 30 Dec 2026 12:37:04 GMT",
-      "timestamp": 1798634224,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "The Athletic",
-      "title": "Chelsea ban players and staff from playing Fantasy Premier League over team news leaks - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa2RwdDRweDRfeDhFVEVPS1hUTkpvVGlUdVdWTmdQQ3dONkxTdkwwWVdPV19OdzlXRTZPczZrX3dUX0pXZUdJNzk2bXdyRFA1VzIzY0UwSXhuRGt0RUN0NVR4SE5FanZvdHpEQTlfTV9OZ1p6Tm85XzBsQ2duN1BUNUVpRkNOOEhkQUZDZS1ST2c?oc=5",
-      "published": "Wed, 30 Dec 2026 12:04:05 GMT",
-      "timestamp": 1798632245,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "Reuters",
-      "title": "UN experts condemn US military strikes on Cuba - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB?oc=5",
-      "published": "Wed, 30 Dec 2026 12:03:14 GMT",
-      "timestamp": 1798632194,
-      "archive_available": false,
-      "archive_url": null
+      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Reuters",
@@ -264,30 +399,21 @@
     },
     {
       "source": "The Athletic",
-      "title": "Eagles 3-round mock draft: Taking Colin Simmons and other College Football Playoff prospects - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU29IN2laOXpQSlZLOC1kZ2Q1MFJHQ3lrUEVkOTByLWMwRXcxZXlwVUpGTl9kM0NvdnB4UDF5MDJuZG1LRDFJMWQ1RmJXcUxOeVJqbTF1M2tLY3JtM0xQNUtzRm4zOXZYODJlNDFyVWt1aUE3R2Z0dGJLQWRhVTBXRl90cU5hbkJ2SkJsOXB2dnNKQVY0T09kemlTQnViOFVJT2RMNDIxNkUwS2JsSmJkVFJzZGo?oc=5",
-      "published": "Wed, 30 Dec 2026 11:00:50 GMT",
-      "timestamp": 1798628450,
+      "title": "From nytimes.com - The New York Times - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQmstc0diZExRT2gtcjRBSklKa0sta0dYZEQ1QVRZYlRLS2xLOHFGaTBlWjRsZDl2M0NaRi1wUzZobF96ZHVST3RQajFXSmhmZXB5VjNUNEZCM1dTdzJNSmFTMmxHaFpZMkljUjN5ZUh3Z0RKWGhmLVZRNl84RXBIcUdPQWYtUUdydng1bnpSdDBXNXdWcjVOREg1S3lpcmY1VUZrakVaVkNaQ3hzRnAzNUJYQXpJMGVKNFh0WU4zbG54QW9EbEo2dGlILTBMSncwcDFhVkllSm1HU01ZS2ZwUnJCc1pkQkJZdWZtZXZRMVlmX0xfVjJwVkY3ZzJEeWV1SDNRR2ZVeDV3SlU?oc=5",
+      "published": "Wed, 30 Dec 2026 11:38:59 GMT",
+      "timestamp": 1798630739,
       "archive_available": false,
       "archive_url": null
     },
     {
-      "source": "WSJ",
-      "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
-      "link": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
-      "published": "Wed, 30 Dec 2026 10:56:00 GMT",
-      "timestamp": 1798628160,
+      "source": "The Athletic",
+      "title": "QB future for all 32 NFL teams: Lamar Jackson’s rare leverage and other looming questions - The Athletic - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2N4R0h5RzFfbGQ5Tk5ONWM5bTc3TmpLLUMzdkJRcUNGUnBXeXlHMk1kYk1rVFlvQ1VzX3BLSTBtRWZQbm83ODNaRTJVY0ZLbVpFTHdZbzhMY0xxYldDS0JGMmw5TDIzM2JzUDJUY3RHRlBmNnVXRHRNaHJTY3otWklveWRkTUNrQm1MbGRTMTUtNktvQWp4WjFHbWo4Qy0zQlU3UA?oc=5",
+      "published": "Wed, 30 Dec 2026 10:30:32 GMT",
+      "timestamp": 1798626632,
       "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews"
-    },
-    {
-      "source": "BBC",
-      "title": "Stolen Christmas presents tracked down by police and returned within two hours",
-      "link": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:54:22 GMT",
-      "timestamp": 1798628062,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss"
+      "archive_url": null
     },
     {
       "source": "WSJ",
@@ -300,30 +426,12 @@
     },
     {
       "source": "BBC",
-      "title": "New UK-funded French task force to target small boat crossings from remote spots",
-      "link": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 08:27:38 GMT",
-      "timestamp": 1798619258,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC",
-      "title": "Santos goalkeeper and baby son die in speedboat accident",
+      "title": "Brazilian goalkeeper Diogenes and his baby son die in speedboat accident",
       "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 08:23:09 GMT",
       "timestamp": 1798618989,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "The Athletic",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT1cwMnhZclZTNG1lVk5OQUwzQU56UGdDUlpoSTcybG02SEVyTWdmM3IwR0NiWWIzM19JR2VDMm9sbGdabHUtSXpERFFRU2Y3TmJBOFF3SnA4SExxZFVfSDdZVkZzWWRHTW5aVWpuckYwTWtRSzB1bjVZeXdCZk94bXBTd1c4M2JWb3VFem1lVDhaejhWVFM3T2tjc1NsTDBHc1JWTFJISmg5WkdTM29fbFpuZHBzYjk4d053anN4VkN1M2tCTF8tQjdfdEFEZFJybFcxeU44eXRzVlBMNGtoUmtiejJhWGgxeFhmbTc1YmMzdGYxWVh6aEtBZjdzMFNIbHJJcHA2LS1Edmd4VWc?oc=5",
-      "published": "Wed, 30 Dec 2026 05:24:43 GMT",
-      "timestamp": 1798608283,
-      "archive_available": false,
-      "archive_url": null
     },
     {
       "source": "AP",
@@ -344,15 +452,6 @@
       "archive_url": null
     },
     {
-      "source": "The Athletic",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSmJ2aUo1NmZXQTNUMHVQblRrS1RMcm1SVmlxTUx4eEpodF94TEVHd3B1LXRtbTJKdC1jc3VIejZaejVWT1pMVHJjQ2JoeFZFVlFCMHJtaEVHVzhUMnMyVWVPbGRTYWo3V1VfaUljbEswcXgxSE4ybGNhbE1nbUZqYjZ5d1I1TUxzN2hBNFBwb2szdU5jSFFZcEVDOG5INTRKVGhMUW1MSDlLS3FZS3owU1NNeGItWHN6ODJ2aHNLVTduRm5XZ3k3VWlSSFlPQkRfQmFLVktYRmlWUTZZNHBaUDdxeFZYbTA0Z1h5N1dORUpSQlJpM1hqeG5vVElFRVNtcDc1NFVueEdvak9YbE02aFk0OGY2cWhEQm5yN3VULVRkSWhpeEloVlZneEdlQjBkWTY5VVY4eVNqemNsOG9R?oc=5",
-      "published": "Wed, 30 Dec 2026 03:20:55 GMT",
-      "timestamp": 1798600855,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
       "source": "WSJ",
       "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
       "link": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
@@ -360,15 +459,6 @@
       "timestamp": 1798599600,
       "archive_available": false,
       "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews"
-    },
-    {
-      "source": "The Athletic",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNOENjdFY3Vk9mQWFXVlY4Q1FIRndtckNORDhpVnhfa3pYMnZ5Q2lVSnJsZjNaZ3BoejZLWUpDaU9nQ09udmotNVZtLThYTjNXRjdnRkZNRU5rS0o0VkU1dWU3clpOZ0l0Y1ZpMHVPbU9XMUdScmZyZ2FOZTFtT3plenVQc2o5S3RDRlcxVWE1eVFjX1pIZ1UydWtwUmZNUE5iMXFxRlBTcXU5YUtnODduUE5DcmZ6VzBYVXIzRXV5SS1Pc1RFU0tibV94Wk5uS29EM21EOVJyNDEtRll0NGFhS3FQNHdmX0VhbTdlYVVkZi03U252d2hZOG4tVjU5UFk4cE51WHFjU1hJdFVFTXJ3SFd2RnRkU2FIUXRwRlY1T3hJZEJsM1pzeXg1Wk1yYTZl?oc=5",
-      "published": "Wed, 30 Dec 2026 02:41:57 GMT",
-      "timestamp": 1798598517,
-      "archive_available": false,
-      "archive_url": null
     },
     {
       "source": "AP",
@@ -380,92 +470,11 @@
       "archive_url": null
     },
     {
-      "source": "WSJ",
-      "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
-      "link": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews",
-      "published": "Wed, 30 Dec 2026 02:00:00 GMT",
-      "timestamp": 1798596000,
-      "archive_available": true,
-      "archive_url": "http://web.archive.org/web/20261230041113/https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews"
-    },
-    {
-      "source": "WSJ",
-      "title": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
-      "link": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
-      "published": "Wed, 30 Dec 2026 02:00:00 GMT",
-      "timestamp": 1798596000,
-      "archive_available": false,
-      "archive_url": "https://web.archive.org/web/*/https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews"
-    },
-    {
-      "source": "AP",
-      "title": "The ‘Made in America’ label is a small tag with a long, sometimes vague history - AP News",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbGpsTzBOQVlmRTRjVjVvY0Q3Z1ZhRDAxdTRjYlhteE5ubVZVTzhQcEFJVzRQWS1QeTlZdnlvWDdpSnFlQWlvTUM5b3paVnFmRS14N253eEdCUlFpRDkyMFJYNlhuWUlZT282TVpFUUFILWNYal90M0IxUnFrbXlBMHg0SW9JWHM?oc=5",
-      "published": "Wed, 30 Dec 2026 01:01:37 GMT",
-      "timestamp": 1798592497,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "The Athletic",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdUJWZU5YSXhUaVNTRS15c2k5eWtMeFhRdE1rSGhYeTdXeXlfbnRsQWkzUGFDeG8zSTZUQU9PUjZSV3ltMUNyRFA3UmNYejR2MGVTMUw2c0wxZkx5cURmNU44a0VuOU1oVnZUVmtBZm1vcUoxVDRNaDJOT2ZMak1UREI2WkpHWEpnVDNtMkZNSG44Qzd5ZDNDbDdQSi1nT1M1QVFsV1l2ZzZIbV9wNkRtV3V4OE5VQ0RyaEg0bm5jdkJmVzRnZndoYkRHUHBEOU9UV3NPSFZHNzIxMFBpV0JON1VBZnFSTlJKMWM0WkpHelV2bEJCb2VsNWpMc2JfcHJvbUhVTVp0UnNIVzUwenhmeGU3SnNiZw?oc=5",
-      "published": "Wed, 30 Dec 2026 00:22:42 GMT",
-      "timestamp": 1798590162,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "AP",
-      "title": "Hyundai and Kia settle with 50 states and DC over engine fire risk - AP News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUhFRFpLXy1oTGU3QnJ0Qm9QZWVYX2hkQk13b204MS1lT3A5dXpUY1JrcnBaWVp0LXpFaWNDTUtoTS1PWDZ5djJPSUZzYkVDNmFhckVnRWh4UjBkRUtubVdKVTI3clc0b2w0UWlKRmNFV3JReUowNWNiU2thR3hhMHJfeV9fMmZncnFMTnhtZ0hKQ0pwUDNzYnNVd3NCTEVaX2FF?oc=5",
-      "published": "Wed, 30 Dec 2026 00:21:00 GMT",
-      "timestamp": 1798590060,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
       "source": "AP",
       "title": "Another jaguar spotted in Arizona, raising hope for species in US - AP News",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkV4TktHS19oWnlVS0pOTFV2OVBwQUF4cG1GTXFJRXdGandCUnVxVTBLTDZQdzMtcEpJYlgxb05VWEZ5NkVhMkJEaS1ESmVoQTlDNVA3TndocGNiRVktclVISEtUN3pCYXFXeEJVMGJ4STlvV0dfVXVjRm44WkdzR3htdkpKclU3QWpUR2M4SDlQSW0wT3RVbXVXVzZYd2tvTXp2RQ?oc=5",
       "published": "Wed, 30 Dec 2026 00:08:00 GMT",
       "timestamp": 1798589280,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "The Athletic",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUFg0cUZMSm5ZeFBzTjEwTjdWUTR4eUhzVDJxdW5kNnMzcUpQNG93NFVDd2JVLURsWmRFSzl4ZV9iUEFBWEZPTHo5dE1LZHNiVERVV2NzUEk0YXNqeTBBOXRCeVNSdTZfRlUzWWRCYWtHQ1pYa1lDV3BydjJDWmxQWHpqbk5WQjY0b0MzZFpUa1VtZVo4OG5pbVg5SzJ3SzFpRm9teVBOaVpnQTB5VmRJMmJLLWQzUUxWdV9oQkh3amI2TS04b3FicDBxdTZsRXZBWVFuWUN3MGFNc1M1R2dsYkZGMU9HS203ZklsSHZVdndOX21iZ0Y0SEtQcnBaSHNFZzBLWVdmVi1nSFFMSHJmTnFBTU90Rk13WWpEOXpWejM?oc=5",
-      "published": "Tue, 29 Dec 2026 23:45:27 GMT",
-      "timestamp": 1798587927,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "The Athletic",
-      "title": "From nytimes.com - The New York Times - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQekFBU0l5Wks3TmdzRFE3VkNvN19sSzRhbWJBUnRJWVpiRHRWTjVxYW4xWUJodXhEMlcxaTRsOXRsZjNnRWlYeFBoUDlMUThnWGF6ZXlfLTRoNWQ5NFJvWDNWa0haZHVhWEV3aDBZQzlWMGZEUkJDZXdIUUtqb0lKWWQtWTZEeTlkbEtUMWx6ZFRzSTg2TlhRNzBDSGZCMnFzSnBqVGN2WW4tTEdzcVRDRG5Wa0Y2WjY5N3FqVm1Hb1g2cTNaR1VLZGt4amZCQmo5Qk1YekdpT2hOT1N4dDBOM2hRSDRSaWhmb2VfUFp3NTc4UFIzc2Iwb0ZpRE4xa05wZTF0T2dSd1dITnRL?oc=5",
-      "published": "Tue, 29 Dec 2026 23:43:13 GMT",
-      "timestamp": 1798587793,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "AP",
-      "title": "Trump says he wants 'a free Cuba.' It's not clear if the country has a leader who agrees with him - AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzEwbDZnUjlhN21GaTVGdW85U2FlY1poNjNsQUJHa1ZJYmRsLUl2LUlpSXdkTF9CNWJCdV84aHI5VEVJZERoYmdRR1YwZlJEUEhmRnYteEs5UXhTd19qc2szenlpWC01dlFydHMtSlpiMEVzT1FUbV9BY281TXNYRUFhbmxDSGlLZTBrUzJVN0RSX3lUV2Y2TnAwVkIyWU9vUmk0aXZhOA?oc=5",
-      "published": "Tue, 29 Dec 2026 23:32:51 GMT",
-      "timestamp": 1798587171,
-      "archive_available": false,
-      "archive_url": null
-    },
-    {
-      "source": "The Athletic",
-      "title": "Warriors made the trade they hoped they wouldn’t have to make. Now the question is health - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkR2Z0RUeWEzQWwtYkN1RDBqMENibkp2ZG94N2hKT3dMVG1raUt0TzJOUDJ5MU1mVVZyWThEbDNobTNPTGlaNGZUeGQxdFQwREczQnNiQmJZRWhYSEFiN29fY2pHUzQ4VzVVX0dya0ZDZzZHaFNFc2VaNlBGVEZpX3YwXzU4NXFVVVRGRDY1ODIzMUk2NndmOWROeUV0ajhkcGc?oc=5",
-      "published": "Tue, 29 Dec 2026 23:07:39 GMT",
-      "timestamp": 1798585659,
       "archive_available": false,
       "archive_url": null
     },
@@ -495,15 +504,6 @@
       "timestamp": 1798577220,
       "archive_available": true,
       "archive_url": "http://web.archive.org/web/20261229143507/https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews"
-    },
-    {
-      "source": "AP",
-      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - AP News",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5",
-      "published": "Tue, 29 Dec 2026 19:03:00 GMT",
-      "timestamp": 1798570980,
-      "archive_available": false,
-      "archive_url": null
     },
     {
       "source": "WSJ",
